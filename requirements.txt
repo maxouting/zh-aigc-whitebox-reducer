@@ -1,0 +1,6 @@
+# Main engine dependencies (4-BERT ensemble + Qwen2.5-0.5B Base PPL + Desktop GUI)
+torch>=2.2.0
+transformers>=4.44.0,<5.0.0
+safetensors>=0.4.0
+python-docx>=1.1.0
+flask>=3.0.0

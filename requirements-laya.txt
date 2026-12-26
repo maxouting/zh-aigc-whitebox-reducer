@@ -1,0 +1,5 @@
+# Optional isolated venv for Family D (Tsinghua Laya-ModernBERT 2048-token detector)
+# Recommended to install into ./laya_venv so it does not conflict with transformers 4.x in main env
+torch>=2.6.0
+transformers>=5.0.0
+safetensors>=0.4.0

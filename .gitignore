@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+laya_venv/
+env/
+
+# Models & HuggingFace cache (never commit multi-GB weights)
+models/
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Build artifacts & local user files
+*.exe
+dist/
+build/
+*.log
+*.docx
+*.pdf
+backup/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
